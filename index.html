@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Senyum Dental — Klinik Gigi Modern</title>
+  <meta name="description" content="Senyum Dental menyediakan layanan perawatan gigi profesional dengan dokter berpengalaman dan fasilitas modern.">
+  <meta name="theme-color" content="#f8faf6">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><i class="fa-regular fa-clock"></i> Senin - Sabtu, 09.00 - 20.00</span>
+      <a href="tel:+6281234567890">
+        <i class="fa-solid fa-phone"></i> +62 812-3456-7890
+      </a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-tooth"></i></span>
+        <span>SENYUM<span class="logo-light">DENTAL</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Beranda</a>
+        <a href="#services">Layanan</a>
+        <a href="#doctors">Dokter</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Kontak</a>
+        <a href="#booking" class="nav-cta">Booking Sekarang <i class="fa-solid fa-arrow-right"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow"><span></span> YOUR SMILE, OUR PRIORITY</span>
+          <h1>Healthy teeth.<br><em>Beautiful</em> smile.</h1>
+          <p>
+            Perawatan gigi profesional dengan sentuhan yang lebih nyaman.
+            Karena setiap senyuman pantas mendapatkan perawatan terbaik.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Buat Janji <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#services" class="text-link">Lihat Layanan <i class="fa-solid fa-arrow-down"></i></a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-avatars">
+              <img src="https://i.pravatar.cc/80?img=47" alt="Pasien">
+              <img src="https://i.pravatar.cc/80?img=44" alt="Pasien">
+              <img src="https://i.pravatar.cc/80?img=12" alt="Pasien">
+            </div>
+            <div>
+              <strong>1.200+</strong>
+              <span>Senyuman telah dirawat</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1100&q=85"
+            alt="Dokter gigi sedang melakukan pemeriksaan"
+          >
+          <div class="floating-card">
+            <div class="floating-icon"><i class="fa-solid fa-shield-heart"></i></div>
+            <div>
+              <strong>Care you can trust</strong>
+              <span>Professional dental care</span>
+            </div>
+          </div>
+          <div class="hero-circle"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>5+</strong><span>Tahun Pengalaman</span></div>
+        <div><strong>1.2K+</strong><span>Pasien Ditangani</span></div>
+        <div><strong>4.9/5</strong><span>Rating Pasien</span></div>
+        <div><strong>100%</strong><span>Care & Comfort</span></div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">OUR SERVICES</span>
+            <h2>Complete care for<br>your <em>perfect smile.</em></h2>
+          </div>
+          <p>Mulai dari pemeriksaan rutin hingga perawatan estetika, kami hadir untuk menjaga kesehatan gigimu.</p>
+        </div>
+
+        <div class="service-grid" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=85"
+            alt="Interior klinik gigi modern"
+          >
+          <div class="about-label">
+            <strong>01</strong>
+            <span>Comfort comes first</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">WHY CHOOSE US</span>
+          <h2>More than dental care, <em>we care about you.</em></h2>
+          <p>
+            Kami percaya pengalaman perawatan gigi seharusnya terasa nyaman,
+            aman, dan menyenangkan. Tim kami berkomitmen memberikan pelayanan
+            terbaik untuk setiap pasien.
+          </p>
+
+          <div class="benefit-list">
+            <div><i class="fa-solid fa-circle-check"></i><span>Dokter profesional dan berpengalaman</span></div>
+            <div><i class="fa-solid fa-circle-check"></i><span>Peralatan modern dan steril</span></div>
+            <div><i class="fa-solid fa-circle-check"></i><span>Lingkungan klinik nyaman</span></div>
+            <div><i class="fa-solid fa-circle-check"></i><span>Informasi biaya transparan</span></div>
+          </div>
+
+          <a href="#booking" class="btn btn-primary">Konsultasi Sekarang <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section doctors" id="doctors">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">MEET OUR TEAM</span>
+            <h2>Meet the people<br>behind your <em>smile.</em></h2>
+          </div>
+          <p>Tim dokter kami siap membantu memberikan perawatan sesuai kebutuhan gigimu.</p>
+        </div>
+
+        <div class="doctor-grid" id="doctorGrid"></div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <span class="eyebrow">BOOK AN APPOINTMENT</span>
+          <h2>Your journey to a better smile <em>starts here.</em></h2>
+          <p>Isi formulir berikut untuk mengajukan jadwal konsultasi. Tim kami akan membantu mengonfirmasi janji temu melalui WhatsApp.</p>
+
+          <div class="booking-contact">
+            <div class="contact-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <div><strong>Easy appointment</strong><span>Pilih layanan dan dokter pilihanmu.</span></div>
+          </div>
+          <div class="booking-contact">
+            <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div><strong>Quick confirmation</strong><span>Konfirmasi melalui WhatsApp.</span></div>
+          </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <h3>Book your visit</h3>
+          <p>Lengkapi informasi di bawah ini.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" placeholder="Nama kamu" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Nomor WhatsApp</label>
+              <input type="tel" id="phone" placeholder="08xxxxxxxxxx" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Pilih Layanan</label>
+            <select id="service" required>
+              <option value="">Pilih layanan</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="doctor">Pilih Dokter</label>
+            <select id="doctor" required>
+              <option value="">Pilih dokter</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Tanggal</label>
+              <input type="date" id="date" required>
+            </div>
+            <div class="form-group">
+              <label for="time">Jam</label>
+              <select id="time" required>
+                <option value="">Pilih jam</option>
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+                <option>18:00</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Catatan (opsional)</label>
+            <textarea id="message" rows="3" placeholder="Ceritakan keluhan atau kebutuhanmu..."></textarea>
+          </div>
+
+          <div class="booking-summary" id="bookingSummary">
+            <span>Estimasi biaya</span>
+            <strong id="estimatedPrice">Pilih layanan terlebih dahulu</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Kirim Booking via WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+          <small class="form-note">*Jadwal belum terkonfirmasi sampai tim klinik menghubungi kamu.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="testimonial-heading">
+          <span class="eyebrow">PATIENT STORIES</span>
+          <h2>Smiles that speak <em>for themselves.</em></h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Tempatnya nyaman, dokternya ramah dan menjelaskan semuanya dengan detail. Pengalaman pertama scaling jadi menyenangkan."</p>
+            <div class="patient"><img src="https://i.pravatar.cc/80?img=47" alt=""><div><strong>Sarah Putri</strong><span>Regular Patient</span></div></div>
+          </article>
+          <article class="testimonial-card featured-testimonial">
+            <div class="stars">★★★★★</div>
+            <p>"Pelayanannya profesional. Dari awal booking sampai selesai perawatan semuanya mudah dan informatif."</p>
+            <div class="patient"><img src="https://i.pravatar.cc/80?img=12" alt=""><div><strong>Rizky Ananda</strong><span>Regular Patient</span></div></div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Kliniknya bersih dan modern. Saya merasa lebih tenang karena dokter menjelaskan prosedurnya terlebih dahulu."</p>
+            <div class="patient"><img src="https://i.pravatar.cc/80?img=44" alt=""><div><strong>Nadia Amelia</strong><span>Regular Patient</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <span class="eyebrow">WE ARE HERE FOR YOU</span>
+          <h2>Ready to show off<br>your <em>best smile?</em></h2>
+        </div>
+        <a href="#booking" class="btn btn-white">Book an Appointment <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-tooth"></i></span>
+          <span>SENYUM<span class="logo-light">DENTAL</span></span>
+        </a>
+        <p>Creating healthier smiles through professional and comfortable dental care.</p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <a href="#home">Beranda</a>
+        <a href="#services">Layanan</a>
+        <a href="#doctors">Dokter</a>
+        <a href="#about">Tentang Kami</a>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <span>Jl. Kaliurang No. 25, Yogyakarta</span>
+        <span>+62 812-3456-7890</span>
+        <span>hello@senyumdental.id</span>
+      </div>
+
+      <div>
+        <h4>Opening Hours</h4>
+        <span>Senin - Jumat: 09.00 - 20.00</span>
+        <span>Sabtu: 09.00 - 17.00</span>
+        <span>Minggu: Tutup</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 SENYUM DENTAL. Demo website by BMPRSTY.</span>
+      <span>Designed with care <i class="fa-solid fa-heart"></i></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
